@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{B13E4C0D-476B-4C65-8A11-E649F7D2B1B1}</ProjectGuid>
+    <RootNamespace>BlueDumpCpp</RootNamespace>
+    <WindowsTargetPlatformVersion Condition="'$(WindowsTargetPlatformVersion)' == ''">10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset Condition="'$(PlatformToolset)' == ''">v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset Condition="'$(PlatformToolset)' == ''">v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+    <TargetName>Snoopology</TargetName>
+    <OutDir>$(SolutionDir)bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)build\obj\$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+    <TargetName>Snoopology</TargetName>
+    <OutDir>$(SolutionDir)bin\$(Platform)\$(Configuration)\</OutDir>
+    <IntDir>$(SolutionDir)build\obj\$(Platform)\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;WIN32;_WINDOWS;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(ProjectDir)src\glass;$(ProjectDir)vendor;$(ProjectDir)vendor\imgui;$(ProjectDir)vendor\stb;$(ProjectDir)vendor\miniz;$(ProjectDir)vendor\json;$(ProjectDir)vendor\icons;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>Disabled</Optimization>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;d3dcompiler.lib;dwmapi.lib;winmm.lib;windowscodecs.lib;ole32.lib;comdlg32.lib;uuid.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <PostBuildEvent>
+      <Command>if not exist "$(OutDir)assets\shaders" mkdir "$(OutDir)assets\shaders"
+if exist "$(ProjectDir)assets\shaders" xcopy /y /d /s /e "$(ProjectDir)assets\shaders" "$(OutDir)assets\shaders\"
+if exist "$(ProjectDir)assets\bluedump.ico" copy /y "$(ProjectDir)assets\bluedump.ico" "$(OutDir)assets\"
+if exist "$(ProjectDir)assets\snoopology_logo.png" copy /y "$(ProjectDir)assets\snoopology_logo.png" "$(OutDir)assets\"
+if exist "$(SolutionDir)..\tools" xcopy /y /d /s /e /i "$(SolutionDir)..\tools" "$(OutDir)tools\"
+if exist "$(SolutionDir)..\cache\icons" xcopy /y /d /s /e /i "$(SolutionDir)..\cache\icons" "$(OutDir)cache\icons\"
+if exist "$(SolutionDir)..\config.json" copy /y "$(SolutionDir)..\config.json" "$(OutDir)config.json"
+</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;WIN32;_WINDOWS;NOMINMAX;WIN32_LEAN_AND_MEAN;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)src;$(ProjectDir)src\glass;$(ProjectDir)vendor;$(ProjectDir)vendor\imgui;$(ProjectDir)vendor\stb;$(ProjectDir)vendor\miniz;$(ProjectDir)vendor\json;$(ProjectDir)vendor\icons;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <Optimization>MaxSpeed</Optimization>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>d3d11.lib;dxgi.lib;d3dcompiler.lib;dwmapi.lib;winmm.lib;windowscodecs.lib;ole32.lib;comdlg32.lib;uuid.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <PostBuildEvent>
+      <Command>if not exist "$(OutDir)assets\shaders" mkdir "$(OutDir)assets\shaders"
+if exist "$(ProjectDir)assets\shaders" xcopy /y /d /s /e "$(ProjectDir)assets\shaders" "$(OutDir)assets\shaders\"
+if exist "$(ProjectDir)assets\bluedump.ico" copy /y "$(ProjectDir)assets\bluedump.ico" "$(OutDir)assets\"
+if exist "$(ProjectDir)assets\snoopology_logo.png" copy /y "$(ProjectDir)assets\snoopology_logo.png" "$(OutDir)assets\"
+if exist "$(SolutionDir)..\tools" xcopy /y /d /s /e /i "$(SolutionDir)..\tools" "$(OutDir)tools\"
+if exist "$(SolutionDir)..\cache\icons" xcopy /y /d /s /e /i "$(SolutionDir)..\cache\icons" "$(OutDir)cache\icons\"
+if exist "$(SolutionDir)..\config.json" copy /y "$(SolutionDir)..\config.json" "$(OutDir)config.json"
+</Command>
+    </PostBuildEvent>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ResourceCompile Include="app.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Vendor Headers -->
+    <ClInclude Include="vendor\icons\IconsLucide.h" />
+    <ClInclude Include="vendor\imgui\imconfig.h" />
+    <ClInclude Include="vendor\imgui\imgui.h" />
+    <ClInclude Include="vendor\imgui\imgui_impl_dx11.h" />
+    <ClInclude Include="vendor\imgui\imgui_impl_win32.h" />
+    <ClInclude Include="vendor\imgui\imgui_internal.h" />
+    <ClInclude Include="vendor\imgui\imstb_rectpack.h" />
+    <ClInclude Include="vendor\imgui\imstb_textedit.h" />
+    <ClInclude Include="vendor\imgui\imstb_truetype.h" />
+    <ClInclude Include="vendor\json\json.hpp" />
+    <ClInclude Include="vendor\miniz\miniz.h" />
+    <ClInclude Include="vendor\stb\stb_image.h" />
+    <!-- Core Headers -->
+    <ClInclude Include="src\core\adb_manager.hpp" />
+    <ClInclude Include="src\core\adb_process.hpp" />
+    <ClInclude Include="src\core\apk_parser.hpp" />
+    <ClInclude Include="src\core\dumper_runner.hpp" />
+    <ClInclude Include="src\core\memory_dumper.hpp" />
+    <ClInclude Include="src\core\offset_updater.hpp" />
+    <ClInclude Include="src\core\task_queue.hpp" />
+    <!-- Graphics Headers -->
+    <ClInclude Include="src\graphics\d3d11_renderer.hpp" />
+    <ClInclude Include="src\graphics\desktop_capture.hpp" />
+    <ClInclude Include="src\graphics\glass_pipeline.hpp" />
+    <ClInclude Include="src\graphics\texture_cache.hpp" />
+    <!-- UI Headers -->
+    <ClInclude Include="src\ui\animations.hpp" />
+    <ClInclude Include="src\ui\theme.hpp" />
+    <ClInclude Include="src\ui\window_frame.hpp" />
+    <ClInclude Include="src\ui\views\app_grid.hpp" />
+    <ClInclude Include="src\ui\views\code_explorer.hpp" />
+    <ClInclude Include="src\ui\views\inspector_drawer.hpp" />
+    <ClInclude Include="src\ui\views\offset_updater_view.hpp" />
+    <ClInclude Include="src\ui\views\settings_modal.hpp" />
+    <ClInclude Include="src\ui\views\top_bar.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Vendor Sources -->
+    <ClCompile Include="vendor\imgui\imgui.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_draw.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_impl_dx11.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_impl_win32.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_tables.cpp" />
+    <ClCompile Include="vendor\imgui\imgui_widgets.cpp" />
+    <ClCompile Include="vendor\miniz\miniz.c" />
+    <!-- Core Sources -->
+    <ClCompile Include="src\core\adb_manager.cpp" />
+    <ClCompile Include="src\core\adb_process.cpp" />
+    <ClCompile Include="src\core\apk_parser.cpp" />
+    <ClCompile Include="src\core\dumper_runner.cpp" />
+    <ClCompile Include="src\core\memory_dumper.cpp" />
+    <ClCompile Include="src\core\offset_updater.cpp" />
+    <ClCompile Include="src\core\task_queue.cpp" />
+    <!-- liquidDX11 Glass Sources -->
+    <ClCompile Include="src\glass\backdrop.cpp" />
+    <ClCompile Include="src\glass\glass.cpp" />
+    <!-- Graphics Sources -->
+    <ClCompile Include="src\graphics\d3d11_renderer.cpp" />
+    <ClCompile Include="src\graphics\desktop_capture.cpp" />
+    <ClCompile Include="src\graphics\glass_pipeline.cpp" />
+    <ClCompile Include="src\graphics\texture_cache.cpp" />
+    <!-- UI Sources -->
+    <ClCompile Include="src\ui\animations.cpp" />
+    <ClCompile Include="src\ui\theme.cpp" />
+    <ClCompile Include="src\ui\window_frame.cpp" />
+    <ClCompile Include="src\ui\views\app_grid.cpp" />
+    <ClCompile Include="src\ui\views\code_explorer.cpp" />
+    <ClCompile Include="src\ui\views\inspector_drawer.cpp" />
+    <ClCompile Include="src\ui\views\offset_updater_view.cpp" />
+    <ClCompile Include="src\ui\views\settings_modal.cpp" />
+    <ClCompile Include="src\ui\views\top_bar.cpp" />
+    <!-- Main -->
+    <ClCompile Include="src\main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Shaders and Assets -->
+    <None Include="assets\shaders\acrylic_backdrop.hlsl">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="assets\shaders\glass_refraction.hlsl">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="assets\shaders\kawase_downsample.hlsl">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="assets\shaders\kawase_upsample.hlsl">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+    <None Include="assets\shaders\ripple_effect.hlsl">
+      <DeploymentContent>true</DeploymentContent>
+    </None>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

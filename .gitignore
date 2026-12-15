@@ -1,0 +1,31 @@
+# Build outputs
+/bin/
+/build/
+/out/
+*.obj
+*.pdb
+*.ipdb
+*.iobj
+*.ilk
+*.exp
+*.lib
+*.res
+*.exe
+*.dll
+*.log
+
+# Runtime files and local config
+config.json
+imgui.ini
+/cache/
+/dumps/
+/offsets_out/
+/tools/
+*.bin
+
+# IDE / OS
+.vs/
+*.vcxproj.user
+*.suo
+Thumbs.db
+desktop.ini

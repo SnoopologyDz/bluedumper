@@ -1,0 +1,6 @@
+#pragma code_page(65001)
+
+#include <windows.h>
+
+// Application icon (first/lowest icon resource is used by Explorer and the taskbar)
+1 ICON "assets/bluedump.ico"

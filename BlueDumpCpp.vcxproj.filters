@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\vendor">
+      <UniqueIdentifier>{E0983A7F-7C90-4824-A619-C82D70BCFE85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\vendor\imgui">
+      <UniqueIdentifier>{3666DBBC-3199-4A9B-B804-A0FE18DB52B7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\vendor\miniz">
+      <UniqueIdentifier>{4BA5D172-8C59-4B5F-B7BE-9B53A0DF2CAE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src">
+      <UniqueIdentifier>{D762F435-0BC1-4048-A973-2CD61BE97A27}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\core">
+      <UniqueIdentifier>{7CF2CD5D-261B-419F-B3C5-188EF9FA6E27}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\graphics">
+      <UniqueIdentifier>{38BD5209-A495-46D9-81FE-B937DAE23DC5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\ui">
+      <UniqueIdentifier>{FD5C8341-FEA9-4E6F-A746-B4468249BE19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\src\ui\views">
+      <UniqueIdentifier>{8970E9F9-ECB8-4309-8472-E40B0A7B0CD6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\vendor">
+      <UniqueIdentifier>{B132C4A7-D7E3-4017-9005-B0EB08FBE91D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\vendor\icons">
+      <UniqueIdentifier>{45B7FCE8-4AE2-4EEB-9D09-BC1D39D23985}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\vendor\imgui">
+      <UniqueIdentifier>{8BF02A24-F469-42B2-9366-23114947E99A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\vendor\json">
+      <UniqueIdentifier>{D7B69C1F-0205-4ACD-B44E-2E7599D0F387}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\vendor\miniz">
+      <UniqueIdentifier>{AE9ECA41-0164-44DF-85A3-9F9444BA56E1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\vendor\stb">
+      <UniqueIdentifier>{E0FF6A45-9279-4509-9FF9-307AC3FE8414}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src">
+      <UniqueIdentifier>{E5BD14C3-2895-4E7F-BA39-C43422EE2B4F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\core">
+      <UniqueIdentifier>{DF72B9BD-BD03-4D9D-9477-E0A9B4B5F348}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\graphics">
+      <UniqueIdentifier>{0CD5FDE2-421A-48FE-BAEC-30A5E2E208AA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\ui">
+      <UniqueIdentifier>{1712BA64-DC09-4C8E-9807-6B18DDE5B095}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\src\ui\views">
+      <UniqueIdentifier>{59C1BA90-7FDE-4589-9BFF-38BC98A6F1D5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resource Files\shaders">
+      <UniqueIdentifier>{1A3FD514-A3D8-442E-9C8A-02D1E4BF7F54}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Vendor Headers -->
+    <ClInclude Include="vendor\icons\IconsLucide.h">
+      <Filter>Header Files\vendor\icons</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imconfig.h">
+      <Filter>Header Files\vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imgui.h">
+      <Filter>Header Files\vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imgui_impl_dx11.h">
+      <Filter>Header Files\vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imgui_impl_win32.h">
+      <Filter>Header Files\vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imgui_internal.h">
+      <Filter>Header Files\vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imstb_rectpack.h">
+      <Filter>Header Files\vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imstb_textedit.h">
+      <Filter>Header Files\vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\imgui\imstb_truetype.h">
+      <Filter>Header Files\vendor\imgui</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\json\json.hpp">
+      <Filter>Header Files\vendor\json</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\miniz\miniz.h">
+      <Filter>Header Files\vendor\miniz</Filter>
+    </ClInclude>
+    <ClInclude Include="vendor\stb\stb_image.h">
+      <Filter>Header Files\vendor\stb</Filter>
+    </ClInclude>
+    <!-- Core Headers -->
+    <ClInclude Include="src\core\adb_manager.hpp">
+      <Filter>Header Files\src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\adb_process.hpp">
+      <Filter>Header Files\src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\apk_parser.hpp">
+      <Filter>Header Files\src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\dumper_runner.hpp">
+      <Filter>Header Files\src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\memory_dumper.hpp">
+      <Filter>Header Files\src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\offset_updater.hpp">
+      <Filter>Header Files\src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="src\core\task_queue.hpp">
+      <Filter>Header Files\src\core</Filter>
+    </ClInclude>
+    <!-- Graphics Headers -->
+    <ClInclude Include="src\graphics\d3d11_renderer.hpp">
+      <Filter>Header Files\src\graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\desktop_capture.hpp">
+      <Filter>Header Files\src\graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\glass_pipeline.hpp">
+      <Filter>Header Files\src\graphics</Filter>
+    </ClInclude>
+    <ClInclude Include="src\graphics\texture_cache.hpp">
+      <Filter>Header Files\src\graphics</Filter>
+    </ClInclude>
+    <!-- UI Headers -->
+    <ClInclude Include="src\ui\animations.hpp">
+      <Filter>Header Files\src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\theme.hpp">
+      <Filter>Header Files\src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\window_frame.hpp">
+      <Filter>Header Files\src\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\views\app_grid.hpp">
+      <Filter>Header Files\src\ui\views</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\views\code_explorer.hpp">
+      <Filter>Header Files\src\ui\views</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\views\inspector_drawer.hpp">
+      <Filter>Header Files\src\ui\views</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\views\offset_updater_view.hpp">
+      <Filter>Header Files\src\ui\views</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\views\settings_modal.hpp">
+      <Filter>Header Files\src\ui\views</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ui\views\top_bar.hpp">
+      <Filter>Header Files\src\ui\views</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Vendor Sources -->
+    <ClCompile Include="vendor\imgui\imgui.cpp">
+      <Filter>Source Files\vendor\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_draw.cpp">
+      <Filter>Source Files\vendor\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_impl_dx11.cpp">
+      <Filter>Source Files\vendor\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_impl_win32.cpp">
+      <Filter>Source Files\vendor\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_tables.cpp">
+      <Filter>Source Files\vendor\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\imgui\imgui_widgets.cpp">
+      <Filter>Source Files\vendor\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="vendor\miniz\miniz.c">
+      <Filter>Source Files\vendor\miniz</Filter>
+    </ClCompile>
+    <!-- Core Sources -->
+    <ClCompile Include="src\core\adb_manager.cpp">
+      <Filter>Source Files\src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\adb_process.cpp">
+      <Filter>Source Files\src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\apk_parser.cpp">
+      <Filter>Source Files\src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\dumper_runner.cpp">
+      <Filter>Source Files\src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\memory_dumper.cpp">
+      <Filter>Source Files\src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\offset_updater.cpp">
+      <Filter>Source Files\src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\task_queue.cpp">
+      <Filter>Source Files\src\core</Filter>
+    </ClCompile>
+    <!-- Graphics Sources -->
+    <ClCompile Include="src\graphics\d3d11_renderer.cpp">
+      <Filter>Source Files\src\graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\desktop_capture.cpp">
+      <Filter>Source Files\src\graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\glass_pipeline.cpp">
+      <Filter>Source Files\src\graphics</Filter>
+    </ClCompile>
+    <ClCompile Include="src\graphics\texture_cache.cpp">
+      <Filter>Source Files\src\graphics</Filter>
+    </ClCompile>
+    <!-- UI Sources -->
+    <ClCompile Include="src\ui\animations.cpp">
+      <Filter>Source Files\src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\theme.cpp">
+      <Filter>Source Files\src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\window_frame.cpp">
+      <Filter>Source Files\src\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\views\app_grid.cpp">
+      <Filter>Source Files\src\ui\views</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\views\code_explorer.cpp">
+      <Filter>Source Files\src\ui\views</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\views\inspector_drawer.cpp">
+      <Filter>Source Files\src\ui\views</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\views\offset_updater_view.cpp">
+      <Filter>Source Files\src\ui\views</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\views\settings_modal.cpp">
+      <Filter>Source Files\src\ui\views</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\views\top_bar.cpp">
+      <Filter>Source Files\src\ui\views</Filter>
+    </ClCompile>
+    <!-- Main -->
+    <ClCompile Include="src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <!-- Shaders -->
+    <None Include="assets\shaders\acrylic_backdrop.hlsl">
+      <Filter>Resource Files\shaders</Filter>
+    </None>
+    <None Include="assets\shaders\glass_refraction.hlsl">
+      <Filter>Resource Files\shaders</Filter>
+    </None>
+    <None Include="assets\shaders\kawase_downsample.hlsl">
+      <Filter>Resource Files\shaders</Filter>
+    </None>
+    <None Include="assets\shaders\kawase_upsample.hlsl">
+      <Filter>Resource Files\shaders</Filter>
+    </None>
+    <None Include="assets\shaders\ripple_effect.hlsl">
+      <Filter>Resource Files\shaders</Filter>
+    </None>
+  </ItemGroup>
+</Project>
