@@ -1,8 +1,8 @@
-# BlueDumpCpp (Snoopology)
+# BlueDumper (Snoopology)
 
 ![Snoopology screenshot](shot_flat.png)
 
-Snoopology is a native Windows desktop toolkit for Android apps. It connects to BlueStacks or any ADB device, lists installed apps, runs an il2cpp dump, lets you browse types, methods and code, and updates offsets after a game update. The UI uses a frosted-glass look with a D3D11 renderer.
+BlueDumper (Snoopology) is a native Windows desktop toolkit for Android apps. It connects to BlueStacks or any ADB device, lists installed apps, runs an il2cpp dump, lets you browse types, methods and code, and updates offsets after a game update. The UI uses a frosted-glass look with a D3D11 renderer.
 
 ## Features
 
